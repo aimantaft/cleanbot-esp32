@@ -1,0 +1,9 @@
+# Real Wi-Fi password and Firebase URLs - never upload
+secrets.h
+
+# Build output / editor files
+build/
+*.bin
+*.elf
+.vscode/
+.DS_Store
